@@ -16,4 +16,4 @@ O projeto utiliza:
 - wiki: Informações complementares sobre o fluxo Git
 
 ## Repositório
-DevStudy Hub no GitHub
+[DevStudy Hub no GitHub](https://github.com/mateusvsaraujo2-Slyter/devstudy-hub)
