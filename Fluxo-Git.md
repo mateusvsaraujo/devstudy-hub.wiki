@@ -18,7 +18,8 @@ git pull origin main
 git checkout -b 
 git add .
 git commit -m 
-git push -u origin``` 
+git push -u origin
+```
 
 ## Resultado
 Esse fluxo permitiu organizar as tarefas, acompanhar o histórico de commits e revisar as alterações antes de integrá-las à branch principal.
