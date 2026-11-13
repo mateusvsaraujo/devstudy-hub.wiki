@@ -6,7 +6,7 @@ Padronizar a criação de branches e as mensagens dos commits no DevStudy Hub.
 Utilizamos nomes que identificam a finalidade de cada alteração:
 
 Prefixo | Finalidade | Exemplo
--------  ------------ --------
+|------- | ------------ |--------|
 Feature/ | Nova funcionalidade | feature/3-pagina
 docs/ | Documentação | docs/parte-6-readme
 exercicio/ | Prática de comandos Git | exercicio/5-stash
